@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Transaction Records</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+   <nav>
+    <div class="left">
+      <span class="hamburger">&#9776;</span>
+      <h1>Records</h1>
+    </div>
+  </nav>
+
+  <!-- Hamburger Menu -->
+  <div class="hamburger-menu" id="hamburgerMenu">
+    <div class="profile">
+      <img src="./assests/profile.png" alt="Profile">
+      <span id="userNameMenu">User Name</span>
+    </div>
+        
+    <div class="separator"></div>
+    <ul>
+    <li><a href="main.html">Home</a></li>
+    <li><a href="records.html">Records</a></li>
+    <li><a href="payments.html">Planned Payments</a></li>
+    <li><a href="budgets.html">Budget</a></li>
+    <li><a href="shoppinglist.html">Shopping List</a></li>
+
+      <li id="darkModeToggle">Dark Mode</li>
+      <li id="logoutBtn">Logout</li>
+    </ul>
+  </div>
+    <div class="record">
+        <div class="filters">
+           <select id="filterCategory">
+        <option value="">All Categories</option>
+      </select>
+      From: <input type="date" id="fromDate">
+      To: <input type="date" id="toDate">
+      <button id="filterBtn">Filter</button>
+      <button id="resetBtn">Reset</button>
+        </div>
+
+
+        <div id="transactionList" class="transaction-list"></div>
+    </div>
+  <script src="records.js"></script>
+  <script src="darkMode.js"></script>
+</body>
+</html>

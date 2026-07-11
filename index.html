@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CashLens</title>
+  <link rel="stylesheet" href="index.css">
+  <link href="https://fonts.googleapis.com/css2?family=Bubblegum+Sans&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Splash Screen -->
+  <div id="splash" class="splash">
+    <img src="./assests/logo.png" alt="App Logo">
+  </div>
+
+  <!-- Main loggin -->
+  <div class="container hidden" id="app">
+
+    <!-- Top Image Section -->
+    <div class="image-section">
+      <img src="./assests/logo.png" alt="Banner">
+    </div>
+
+    <!-- Landing Page -->
+    <div class="form-section page" id="landing">
+      <h2>CashLens</h2>
+      <div class="buttons">
+        <button onclick="navigate('login-email')">Login</button>
+        <button onclick="navigate('signup-email')">Sign Up</button>
+      </div>
+    </div>
+
+    <!-- Login Email -->
+    <div class="form-section page" id="login-email">
+      <h2>CashLens</h2>
+      <span>Login</span>
+      <p>Enter the registered mail</p>
+      <input type="email" id="loginEmail" placeholder="Enter your email">
+      <button onclick="nextLoginEmail()">Next</button>
+      <p id="loginEmailError"></p>
+    </div>
+
+    <!-- Login Password -->
+    <div class="form-section page" id="login-password">
+      <h2>CashLens</h2>
+      <span>Login Password</span>
+      <input type="password" id="loginPassword" placeholder="Password">
+      <button onclick="login()">Login</button>
+      <p id="loginPasswordError"></p>
+    </div>
+
+    <!-- Signup Email -->
+    <div class="form-section page" id="signup-email">
+      <h2>CashLens</h2>
+      <span>Sign Up</span>
+      <input type="email" id="signupEmail" placeholder="Enter your email">
+      <button onclick="nextSignupEmail()">Next</button>
+      <p id="signupEmailError"></p>
+    </div>
+
+    <!-- Signup Password -->
+    <div class="form-section page" id="signup-password">
+      <h2>CashLens</h2>
+      <span>Create Password</span>
+      <input type="password" id="signupPassword" placeholder="Password">
+      <button onclick="signup()">Sign Up</button>
+    </div>
+
+    <!-- Few Steps Page -->
+    <div class="form-section page" id="few-steps">
+      <img src="./assests/tick.png" alt="img">
+      <h2>Almost Ready!</h2>
+      <h3>Few steps to do before tracking your money...</h3>
+    </div>
+
+    <!-- Additional Info Page -->
+    <div class="form-section page" id="additional-info">
+      <h2>Set Up Your Account</h2>
+
+      <h3>User Name:</h3>
+      <input type="text" id="userName" placeholder="Enter your name">
+
+      <div class="custom-select" id="currencySelect">
+        <h3>Currency Symbol:</h3>
+        <div class="selected">Select Currency<span>▼</span></div>
+        <ul class="options">
+          <li data-value="₹">Indian Rupee (₹)</li>
+          <li data-value="$">US Dollar ($)</li>
+          <li data-value="€">Euro (€)</li>
+          <li data-value="£">British Pound (£)</li>
+          <li data-value="¥">Japanese Yen (¥)</li>
+          <li data-value="₩">South Korean Won (₩)</li>
+          <li data-value="₺">Turkish Lira (₺)</li>
+          <li data-value="₽">Russian Ruble (₽)</li>
+          <li data-value="₪">Israeli Shekel (₪)</li>
+          <li data-value="₫">Vietnamese Dong (₫)</li>
+          <li data-value="฿">Thai Baht (฿)</li>
+          <li data-value="₱">Philippine Peso (₱)</li>
+          <li data-value="₦">Nigerian Naira (₦)</li>
+          <li data-value="₴">Ukrainian Hryvnia (₴)</li>
+          <li data-value="₡">Costa Rican Colon (₡)</li>
+        </ul>
+      </div>
+
+      <h3>Starting Money:</h3>
+      <input type="number" id="startingMoney" placeholder="Amount">
+
+      <button onclick="saveAdditionalInfo()">Next</button>
+    </div>
+
+  </div>
+          <!-- Welcome Screen -->
+    <!-- Welcome Popup -->
+    <div id="welcome-popup" class="hidden">
+      <div class="popup-content">
+        <h2 id="popupMessage"></h2>
+        <button onclick="closePopup()">Close</button>
+      </div>
+    </div>
+
+  <script src="index.js"></script>
+  <script src="darkMode.js"></script>
+</body>
+</html>

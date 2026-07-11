@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Planned Payments</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body style="margin:0; height:100vh; display:flex; justify-content:center; align-items:center;  font-family:Poppins, sans-serif;">
+
+    <!-- Navbar -->
+  <nav>
+    <div class="left">
+      <span class="hamburger">&#9776;</span>
+      <h1>Planned Paymets</h1>
+    </div>
+  </nav>
+
+  <!-- Hamburger Menu -->
+  <div class="hamburger-menu" id="hamburgerMenu">
+    <div class="profile">
+      <img src="./assests/profile.png" alt="Profile">
+      <span id="userNameMenu">User Name</span>
+    </div>
+        
+    <div class="separator"></div>
+    <ul>
+    <li><a href="main.html">Home</a></li>
+    <li><a href="records.html">Records</a></li>
+    <li><a href="payments.html">Planned Payments</a></li>
+    <li><a href="budgets.html">Budget</a></li>
+    <li><a href="shoppinglist.html">Shopping List</a></li>
+
+      <li id="darkModeToggle">Dark Mode</li>
+      <li id="logoutBtn">Logout</li>
+    </ul>
+  </div>
+
+<div class="upcoming-payments">
+    <h1>Upcoming Payments</h1> 
+    <form id="paymentForm"> 
+        <input type="text" id="paymentTitle" placeholder="Payment Title" required>
+        <input type="number" id="paymentAmount" placeholder="Amount" required>
+        <input type="date" id="paymentDate" required>
+        <button type="submit">Add Payment</button>
+    </form>
+
+    <div class="list">
+        <h3>Upcoming Payments List:</h3> 
+        <ul id="upcomingList" class="payment-list"></ul>
+    </div>
+</div>
+
+  <script src="payments.js"></script>
+  <script src="darkMode.js"></script>
+</body>
+</html>

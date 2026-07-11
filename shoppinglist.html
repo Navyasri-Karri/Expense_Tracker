@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <div class="left">
+      <span class="hamburger">&#9776;</span>
+      <h1>Shopping List</h1>
+    </div>
+  </nav>
+      <!-- Hamburger Menu -->
+    <div class="hamburger-menu" id="hamburgerMenu">
+        <div class="profile">
+        <img src="./assests/profile.png" alt="Profile">
+        <span id="userNameMenu">User Name</span>
+    </div>
+        
+    <div class="separator"></div>
+    <ul>
+    <li><a href="main.html">Home</a></li>
+    <li><a href="records.html">Records</a></li>
+    <li><a href="payments.html">Planned Payments</a></li>
+    <li><a href="budgets.html">Budget</a></li>
+    <li><a href="shoppinglist.html">Shopping List</a></li>
+
+      <li id="darkModeToggle">Dark Mode</li>
+      <li id="logoutBtn">Logout</li>
+    </ul>
+  </div>
+
+    <div class="shopping-container">
+    <h2>Shopping List</h2>
+
+    <div class="input-group">
+        <input type="text" id="itemName" placeholder="Item name">
+        <input type="number" id="itemQty" placeholder="Qty" min="1">
+        <input type="number" id="itemPrice" placeholder="Price" min="0">
+        <button id="addItemBtn">Add</button>
+    </div>
+
+    <ul id="shoppingList"></ul>
+
+    <div class="total">
+        <strong>Total: <span id="totalAmount">0</span></strong>
+    </div>
+    </div>
+
+    </div>
+   <script src="shoppinglist.js"></script>
+   <script src="darkMode.js"></script>
+</body>
+</html>

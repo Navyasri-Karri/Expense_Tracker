@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CashLens</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Bubblegum+Sans&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav>
+    <div class="left">
+      <span class="hamburger">&#9776;</span>
+      <h1>Home</h1>
+    </div>
+  </nav>
+
+  <!-- Hamburger Menu -->
+  <div class="hamburger-menu" id="hamburgerMenu">
+    <div class="profile">
+      <img src="./assests/profile.png" alt="Profile">
+      <span id="userNameMenu">User Name</span>
+    </div>
+        
+    <div class="separator"></div>
+    <ul>
+    <li><a href="main.html">Home</a></li>
+    <li><a href="records.html">Records</a></li>
+    <li><a href="payments.html">Planned Payments</a></li>
+    <li><a href="budgets.html">Budget</a></li>
+    <li><a href="shoppinglist.html">Shopping List</a></li>
+
+      <li id="darkModeToggle">Dark Mode</li>
+      <li id="logoutBtn">Logout</li>
+    </ul>
+  </div>
+
+  <!-- Main Content -->
+  <div class="main">
+    <div class="tabs">
+      <div class="tab active" data-target="accountsSection">Accounts</div>
+      <div class="tab" data-target="budgetsSection">Budgets & Goals</div>
+    </div>
+
+    <!-- Accounts Section -->
+    <div class="section active" id="accountsSection">
+      <div class="card">
+        <h3>Total Amount :</h3>
+        <span id="startingMoneyDisplay">₹0</span>
+      </div>
+    </div>
+    <!--budget section-->
+    <div class="budget-tracking-container">
+      <div class="card">
+      <h3>Budget Tracking :</h3>
+      <div id="noBudgetsMessage">
+        You don't have any budgets yet.
+       </div>
+       <button id="addBudgetBtn">Add Budget</button>
+      <ul id="budgetProgressList" ></ul>
+      </div>
+    </div>
+
+
+<!-- Floating Plus Button -->
+  <button id="addBtn" class="fab">+</button>
+
+  <!-- Transaction Page -->
+  <div id="transactionPage" class="transaction-page hidden">
+
+      <!-- Header -->
+      <div class="transaction-top">
+        <button id="closePage">✖</button>
+        <h2>ADD TRANSACTION</h2>
+        <button id="savePage">✔</button>
+      </div>
+
+      <!-- Transaction Type -->
+      <div class="transaction-type">
+        <button class="tab active" data-type="expense">Expense</button>
+        <button class="tab" data-type="income">Income</button>
+        
+      </div>
+
+      <!-- Display Amount -->
+      <div class="currency-display">
+        <span id="amountValue">0</span>
+      </div>
+
+      <!-- Account & Category -->
+      <div class="account-category">
+        <div class="account">Account<br><strong>CASH</strong></div>
+        <div class="category">
+          Category<br>
+          <button id="selectedCategory">Select Category</button>
+        </div>
+      </div>
+
+      <!-- Categories Container -->
+      <div id="categoriesContainer" class="hidden"></div>
+
+      <!-- Num Pad --> <div class="numpad"> <button>7</button><button>8</button><button>9</button><button>+</button> <button>4</button><button>5</button><button>6</button><button>-</button> <button>1</button><button>2</button><button>3</button><button>*</button> <button>.</button><button>0</button><button id="del">⌫</button><button>=</button> </div>
+   </div>
+
+    <div class="container">
+        <h2>Expense Breakdown</h2>
+        <div class="chart-section">
+        <canvas id="expenseDonut"></canvas>
+        <div class="labels">
+            <h3>Categories</h3>
+            <ul id="categoryList"></ul>
+        </div>
+        </div>
+        <div class="subcategories" id="subcategoriesContainer">
+        <h3>Subcategories</h3>
+        <ul id="subCategoryList"></ul>
+        </div>
+    </div>
+    <!-- Line Chart Section -->
+     <div class="line">
+        <div class="chart-section">
+          <h3>Income vs Expense Trend</h3>
+          <canvas id="lineChart" width="550px" height="500px" ></canvas>
+        </div>
+      </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2"></script>
+  <script src="lineChart.js"></script>
+
+  <script src="main.js"></script>
+  <script src="darkMode.js"></script>
+</body>
+</html>
